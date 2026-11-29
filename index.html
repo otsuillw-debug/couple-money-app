@@ -344,18 +344,18 @@ html,body{height:100%;background:var(--bg);font-family:var(--font);overflow:hidd
     <div class="page-head"><div class="page-title">支出を追加</div></div>
     <div class="add-form">
       <div class="fg"><div class="flabel">金額</div><div class="amt-row"><span class="amt-prefix">¥</span><input class="amt-input" id="inp-amount" type="number" placeholder="0" inputmode="numeric"></div></div>
-      <div class="fg"><div class="flabel">メモ</div><input class="finput" id="inp-memo" type="text" placeholder="スーパー、カフェ、食費など"></div>
+      <div class="fg"><div class="flabel">メモ</div><input class="finput" id="inp-memo" type="text" placeholder="スーパー、カフェ、ランチなど"></div>
       <div class="fg"><div class="flabel">日付</div><input class="finput" id="inp-date" type="date"></div>
       <div class="fg">
         <div class="flabel">カテゴリ</div>
         <div class="cat-grid">
-          <div class="cat-opt sel" data-cat="食費" onclick="selCat(this)"><span class="cat-opt-ic">🍜</span><span class="cat-opt-lb">食費</span></div>
+          <div class="cat-opt sel" data-cat="食費" onclick="selCat(this)"><span class="cat-opt-ic">🛒</span><span class="cat-opt-lb">食費</span></div>
+          <div class="cat-opt" data-cat="外食" onclick="selCat(this)"><span class="cat-opt-ic">🍜</span><span class="cat-opt-lb">外食</span></div>
           <div class="cat-opt" data-cat="家賃" onclick="selCat(this)"><span class="cat-opt-ic">🏠</span><span class="cat-opt-lb">家賃</span></div>
           <div class="cat-opt" data-cat="光熱費" onclick="selCat(this)"><span class="cat-opt-ic">💡</span><span class="cat-opt-lb">光熱費</span></div>
           <div class="cat-opt" data-cat="娯楽" onclick="selCat(this)"><span class="cat-opt-ic">🎉</span><span class="cat-opt-lb">娯楽</span></div>
           <div class="cat-opt" data-cat="日用品" onclick="selCat(this)"><span class="cat-opt-ic">🧴</span><span class="cat-opt-lb">日用品</span></div>
           <div class="cat-opt" data-cat="交通" onclick="selCat(this)"><span class="cat-opt-ic">🚃</span><span class="cat-opt-lb">交通</span></div>
-          <div class="cat-opt" data-cat="医療" onclick="selCat(this)"><span class="cat-opt-ic">🏥</span><span class="cat-opt-lb">医療</span></div>
           <div class="cat-opt" data-cat="その他" onclick="selCat(this)"><span class="cat-opt-ic">📦</span><span class="cat-opt-lb">その他</span></div>
         </div>
       </div>
@@ -499,12 +499,12 @@ html,body{height:100%;background:var(--bg);font-family:var(--font);overflow:hidd
       <div class="set-sec-title">カテゴリ目標金額（月）</div>
       <div class="set-card" id="budget-settings-card">
         <div class="set-row-v"><div class="set-row-head"><span class="set-row-icon">🏠</span><div class="set-row-label">家賃</div></div><input class="set-inp-full" id="budget-家賃" type="number" placeholder="未設定" oninput="saveBudget('家賃',this.value)"></div>
-        <div class="set-row-v"><div class="set-row-head"><span class="set-row-icon">🍜</span><div class="set-row-label">食費</div></div><input class="set-inp-full" id="budget-食費" type="number" placeholder="未設定" oninput="saveBudget('食費',this.value)"></div>
+        <div class="set-row-v"><div class="set-row-head"><span class="set-row-icon">🛒</span><div class="set-row-label">食費</div></div><input class="set-inp-full" id="budget-食費" type="number" placeholder="未設定" oninput="saveBudget('食費',this.value)"></div>
+        <div class="set-row-v"><div class="set-row-head"><span class="set-row-icon">🍜</span><div class="set-row-label">外食</div></div><input class="set-inp-full" id="budget-外食" type="number" placeholder="未設定" oninput="saveBudget('外食',this.value)"></div>
         <div class="set-row-v"><div class="set-row-head"><span class="set-row-icon">💡</span><div class="set-row-label">光熱費</div></div><input class="set-inp-full" id="budget-光熱費" type="number" placeholder="未設定" oninput="saveBudget('光熱費',this.value)"></div>
         <div class="set-row-v"><div class="set-row-head"><span class="set-row-icon">🎉</span><div class="set-row-label">娯楽</div></div><input class="set-inp-full" id="budget-娯楽" type="number" placeholder="未設定" oninput="saveBudget('娯楽',this.value)"></div>
         <div class="set-row-v"><div class="set-row-head"><span class="set-row-icon">🧴</span><div class="set-row-label">日用品</div></div><input class="set-inp-full" id="budget-日用品" type="number" placeholder="未設定" oninput="saveBudget('日用品',this.value)"></div>
         <div class="set-row-v"><div class="set-row-head"><span class="set-row-icon">🚃</span><div class="set-row-label">交通</div></div><input class="set-inp-full" id="budget-交通" type="number" placeholder="未設定" oninput="saveBudget('交通',this.value)"></div>
-        <div class="set-row-v"><div class="set-row-head"><span class="set-row-icon">🏥</span><div class="set-row-label">医療</div></div><input class="set-inp-full" id="budget-医療" type="number" placeholder="未設定" oninput="saveBudget('医療',this.value)"></div>
         <div class="set-row-v"><div class="set-row-head"><span class="set-row-icon">📦</span><div class="set-row-label">その他</div></div><input class="set-inp-full" id="budget-その他" type="number" placeholder="未設定" oninput="saveBudget('その他',this.value)"></div>
       </div>
       <div style="font-size:11px;color:var(--tertiary);margin-top:6px;line-height:1.5">未設定のカテゴリは差分バッジが表示されません</div>
@@ -609,13 +609,13 @@ html,body{height:100%;background:var(--bg);font-family:var(--font);overflow:hidd
       <div class="fg">
         <div class="flabel">カテゴリ</div>
         <div class="cat-grid" id="edit-cat-grid">
-          <div class="cat-opt" data-cat="食費" onclick="selEditCat(this)"><span class="cat-opt-ic">🍜</span><span class="cat-opt-lb">食費</span></div>
+          <div class="cat-opt" data-cat="食費" onclick="selEditCat(this)"><span class="cat-opt-ic">🛒</span><span class="cat-opt-lb">食費</span></div>
+          <div class="cat-opt" data-cat="外食" onclick="selEditCat(this)"><span class="cat-opt-ic">🍜</span><span class="cat-opt-lb">外食</span></div>
           <div class="cat-opt" data-cat="家賃" onclick="selEditCat(this)"><span class="cat-opt-ic">🏠</span><span class="cat-opt-lb">家賃</span></div>
           <div class="cat-opt" data-cat="光熱費" onclick="selEditCat(this)"><span class="cat-opt-ic">💡</span><span class="cat-opt-lb">光熱費</span></div>
           <div class="cat-opt" data-cat="娯楽" onclick="selEditCat(this)"><span class="cat-opt-ic">🎉</span><span class="cat-opt-lb">娯楽</span></div>
           <div class="cat-opt" data-cat="日用品" onclick="selEditCat(this)"><span class="cat-opt-ic">🧴</span><span class="cat-opt-lb">日用品</span></div>
           <div class="cat-opt" data-cat="交通" onclick="selEditCat(this)"><span class="cat-opt-ic">🚃</span><span class="cat-opt-lb">交通</span></div>
-          <div class="cat-opt" data-cat="医療" onclick="selEditCat(this)"><span class="cat-opt-ic">🏥</span><span class="cat-opt-lb">医療</span></div>
           <div class="cat-opt" data-cat="その他" onclick="selEditCat(this)"><span class="cat-opt-ic">📦</span><span class="cat-opt-lb">その他</span></div>
         </div>
       </div>
@@ -646,13 +646,13 @@ html,body{height:100%;background:var(--bg);font-family:var(--font);overflow:hidd
       <div class="fg">
         <div class="flabel">カテゴリ</div>
         <div class="cat-grid" id="rec-add-cat-grid">
-          <div class="cat-opt" data-cat="食費" onclick="selRecCat(this,'add')"><span class="cat-opt-ic">🍜</span><span class="cat-opt-lb">食費</span></div>
+          <div class="cat-opt" data-cat="食費" onclick="selRecCat(this,'add')"><span class="cat-opt-ic">🛒</span><span class="cat-opt-lb">食費</span></div>
+          <div class="cat-opt" data-cat="外食" onclick="selRecCat(this,'add')"><span class="cat-opt-ic">🍜</span><span class="cat-opt-lb">外食</span></div>
           <div class="cat-opt sel" data-cat="家賃" onclick="selRecCat(this,'add')"><span class="cat-opt-ic">🏠</span><span class="cat-opt-lb">家賃</span></div>
           <div class="cat-opt" data-cat="光熱費" onclick="selRecCat(this,'add')"><span class="cat-opt-ic">💡</span><span class="cat-opt-lb">光熱費</span></div>
           <div class="cat-opt" data-cat="娯楽" onclick="selRecCat(this,'add')"><span class="cat-opt-ic">🎉</span><span class="cat-opt-lb">娯楽</span></div>
           <div class="cat-opt" data-cat="日用品" onclick="selRecCat(this,'add')"><span class="cat-opt-ic">🧴</span><span class="cat-opt-lb">日用品</span></div>
           <div class="cat-opt" data-cat="交通" onclick="selRecCat(this,'add')"><span class="cat-opt-ic">🚃</span><span class="cat-opt-lb">交通</span></div>
-          <div class="cat-opt" data-cat="医療" onclick="selRecCat(this,'add')"><span class="cat-opt-ic">🏥</span><span class="cat-opt-lb">医療</span></div>
           <div class="cat-opt" data-cat="その他" onclick="selRecCat(this,'add')"><span class="cat-opt-ic">📦</span><span class="cat-opt-lb">その他</span></div>
         </div>
       </div>
@@ -682,13 +682,13 @@ html,body{height:100%;background:var(--bg);font-family:var(--font);overflow:hidd
       <div class="fg">
         <div class="flabel">カテゴリ</div>
         <div class="cat-grid" id="rec-edit-cat-grid">
-          <div class="cat-opt" data-cat="食費" onclick="selRecCat(this,'edit')"><span class="cat-opt-ic">🍜</span><span class="cat-opt-lb">食費</span></div>
+          <div class="cat-opt" data-cat="食費" onclick="selRecCat(this,'edit')"><span class="cat-opt-ic">🛒</span><span class="cat-opt-lb">食費</span></div>
+          <div class="cat-opt" data-cat="外食" onclick="selRecCat(this,'edit')"><span class="cat-opt-ic">🍜</span><span class="cat-opt-lb">外食</span></div>
           <div class="cat-opt" data-cat="家賃" onclick="selRecCat(this,'edit')"><span class="cat-opt-ic">🏠</span><span class="cat-opt-lb">家賃</span></div>
           <div class="cat-opt" data-cat="光熱費" onclick="selRecCat(this,'edit')"><span class="cat-opt-ic">💡</span><span class="cat-opt-lb">光熱費</span></div>
           <div class="cat-opt" data-cat="娯楽" onclick="selRecCat(this,'edit')"><span class="cat-opt-ic">🎉</span><span class="cat-opt-lb">娯楽</span></div>
           <div class="cat-opt" data-cat="日用品" onclick="selRecCat(this,'edit')"><span class="cat-opt-ic">🧴</span><span class="cat-opt-lb">日用品</span></div>
           <div class="cat-opt" data-cat="交通" onclick="selRecCat(this,'edit')"><span class="cat-opt-ic">🚃</span><span class="cat-opt-lb">交通</span></div>
-          <div class="cat-opt" data-cat="医療" onclick="selRecCat(this,'edit')"><span class="cat-opt-ic">🏥</span><span class="cat-opt-lb">医療</span></div>
           <div class="cat-opt" data-cat="その他" onclick="selRecCat(this,'edit')"><span class="cat-opt-ic">📦</span><span class="cat-opt-lb">その他</span></div>
         </div>
       </div>
@@ -736,7 +736,8 @@ let curMonthIdx=MONTH_RANGE-1;
 // 統一カテゴリパレット（全画面共通）
 const CAT_META={
   '家賃':{icon:'🏠',color:'#8AB4F0'},
-  '食費':{icon:'🍜',color:'#F5C24B'},
+  '食費':{icon:'🛒',color:'#F5C24B'},
+  '外食':{icon:'🍜',color:'#9CCB5A'},
   '光熱費':{icon:'💡',color:'#5FC08A'},
   '娯楽':{icon:'🎉',color:'#D98FDE'},
   '日用品':{icon:'🧴',color:'#F09B6B'},
@@ -744,7 +745,7 @@ const CAT_META={
   '医療':{icon:'🏥',color:'#EB8080'},
   'その他':{icon:'📦',color:'#A89BE0'},
 };
-const CAT_ORDER=['家賃','食費','光熱費','娯楽','日用品','交通','医療','その他'];
+const CAT_ORDER=['家賃','食費','外食','光熱費','娯楽','日用品','交通','医療','その他'];
 function catColor(cat){return (CAT_META[cat]||{}).color||'#A89BE0'}
 function catIcon(cat){return (CAT_META[cat]||{}).icon||'📦'}
 const fmt=n=>'¥'+Math.round(n).toLocaleString('ja-JP');
@@ -993,7 +994,7 @@ function saveBudget(cat, val) {
 }
 
 function loadBudgetInputs() {
-  const cats = ['家賃','食費','光熱費','娯楽','日用品','交通','医療','その他'];
+  const cats = ['家賃','食費','外食','光熱費','娯楽','日用品','交通','医療','その他'];
   cats.forEach(cat => {
     const el = document.getElementById('budget-' + cat);
     if (el) el.value = budgetData[cat] || '';
